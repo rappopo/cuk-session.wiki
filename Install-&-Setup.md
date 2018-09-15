@@ -18,6 +18,9 @@ By default, the following configuration apply:
       "rolling": false,
       "renew": false
     },
+    "flash": {
+      "key": "flash"
+    },
     "useModel": false
   },
   "cuks": {
