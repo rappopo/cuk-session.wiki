@@ -62,7 +62,7 @@ app.use(async (ctx, next) => {
 })
 ```
 
-If you install [CUK View](https://github.com/rappopo/cuk-view/wiki), flash variable can be called like this:
+If you install [CUK View](https://github.com/rappopo/cuk-view/wiki), flash variables are also available in views and can be called like this:
 
-> <p>From: {{ ctx.flash.from }}</p><p>Message: {{ ctx.flash.message }}</p>
+> <p>From: {{ ctx.flash.from }}</p> <p>Message: {{ ctx.flash.message }}</p>
 
