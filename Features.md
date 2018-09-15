@@ -11,7 +11,7 @@ app.use(async (ctx, next) => {
 ...
 ```
 
-By default, session use cookie as its storage. CUK Session provides a very easy way to use ANY CUK Model as session's external storage:
+<a name="storage"></a>By default, session use cookie as its storage. CUK Session provides a very easy way to use ANY CUK Model as session's external storage:
 
 - First set `useModel` to `true` in `session.json` as outlined [here](Install-&-Setup)
 - Second, if you've already setup [a common database connector](https://github.com/rappopo/cuk-model/wiki/Connector) and you want to use it also for session's connector, just put your connector name in `session.json` like this:
