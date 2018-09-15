@@ -42,7 +42,7 @@ By default, session use cookie as its storage. CUK Session provides a very easy 
 
 ## Flash Variable
 
-Flash variable provides you a special variable that only last for the next request. After that, variable is disposed. Very useful to provide message to the user that he/she "Successfully logged in", for instance.
+Flash variable (based on [koa-flash-simple](https://github.com/ifraixedes/node-koa-flash-simple) with minor modifications) provides you a special variable that only last for the next request. After that, variable is disposed. Very useful to provide message to the user that he/she "Successfully logged in", for instance.
 
 Flash variable use session variable internally, with its key is configured in `session.json`. You can change it to something else if it necessary.
 
