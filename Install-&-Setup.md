@@ -53,4 +53,4 @@ Setting properties:
   - `useModel`: whether to use CUK Model for storage or not. Defaults to `false` which means using cookie storage
 - `cuks`: where all settings related to other packages reside
   - `model`: only used if `useModel` above is `true`
-    - `connector`: if `useModel` is `true`, this is the default connector to be used. A memory based storage with no persistance. To change to something else, please [read along here](Features)
+    - `connector`: if `useModel` is `true`, this is the default connector to be used. A memory based storage with no persistance. To change to something else, please [read along here](Features#storage)
