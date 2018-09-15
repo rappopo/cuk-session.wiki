@@ -57,7 +57,7 @@ app.use(async (ctx, next) => {
   })
   let message = ctx.flash.message
   let from = ctx.flash.from
-  // or: let flashVar = ctx.flash.get()
+  // or as a whole: let flashVar = ctx.flash.get()
   ...
 })
 ```
